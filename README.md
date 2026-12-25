@@ -64,5 +64,157 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Veremark is a company surfaced via the API Evangelist harvest backlog (source: secondary-market) and added to the network as a stub for full-pipeline profiling.
-- https://equityzen.com/company/veremark
+Veremark (Veremark Ltd, UK registered company 11681510) provides fast, compliant pre-employment background screening software, covering criminal record, right to work, identity, employment history, education, reference, social media, adverse financial and civil checks across many countries, plus continuous rescreening, the Verepass reusable candidate credential, and ATS/HRIS integrations. Its Verelink API is a RESTful API for plugging Veremark background screening into existing hiring workflows.
+
+**Areas:** Company · Background Checks · Pre-Employment Screening · Human Resources · Hiring · Identity Verification · Compliance
+
+## Veremark on APIs.io
+
+Everything profiled for Veremark is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/veremark/](https://apis.io/providers/veremark/)** — or go straight to one of the APIs or properties below.
+
+### APIs (11)
+
+- [Veremark Candidate API](https://apis.io/apis/veremark/veremark-candidate-api/) — The candidate API from Veremark, for candidate.
+- [Veremark Check API](https://apis.io/apis/veremark/veremark-check-api/) — The check API from Veremark, for check.
+- [Veremark Company API](https://apis.io/apis/veremark/veremark-company-api/) — The company API from Veremark, for company.
+- [Veremark Companysetting API](https://apis.io/apis/veremark/veremark-companysetting-api/) — The companysetting API from Veremark, for companysetting.
+- [Veremark Criteria API](https://apis.io/apis/veremark/veremark-criteria-api/) — The criteria API from Veremark, for criteria.
+- [Veremark Docs API](https://apis.io/apis/veremark/veremark-docs-api/) — The docs API from Veremark, for docs.
+- [Veremark Document API](https://apis.io/apis/veremark/veremark-document-api/) — The document API from Veremark, for document.
+- [Veremark Request API](https://apis.io/apis/veremark/veremark-request-api/) — The request API from Veremark, for request.
+- [Veremark Restricted API](https://apis.io/apis/veremark/veremark-restricted-api/) — The restricted API from Veremark, for restricted.
+- [Veremark User API](https://apis.io/apis/veremark/veremark-user-api/) — The user API from Veremark, for user.
+- [Veremark Webhooks API](https://apis.io/apis/veremark/veremark-webhooks-api/) — The webhooks API from Veremark, for webhooks.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Veremark Agentic Access](https://apis.io/agentic-access/veremark/veremark-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CheckExternal](https://apis.io/schemas/veremark/veremark-check-external/)
+- [Criteria](https://apis.io/schemas/veremark/veremark-criteria/)
+- [CriteriaExtended](https://apis.io/schemas/veremark/veremark-criteria-extended/)
+- [DBSRole](https://apis.io/schemas/veremark/veremark-dbsrole/)
+- [DocumentUploadExternal](https://apis.io/schemas/veremark/veremark-document-upload-external/)
+- [Request](https://apis.io/schemas/veremark/veremark-request/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Veremark Context](https://apis.io/jsonld/veremark/veremark-context/)
+
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Veremark Openapi Overlay](https://apis.io/overlays/veremark/veremark-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Veremark API Rules](https://apis.io/rules/veremark/veremark-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Veremark Authentication](https://apis.io/security/veremark/veremark-authentication/)
+- [Veremark Domain Security](https://apis.io/security/veremark/veremark-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Veremark Plans Pricing](https://apis.io/plans/veremark/veremark-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Veremark Rate Limits](https://apis.io/rate-limits/veremark/veremark-rate-limits/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.veremark.com/)
+- [Documentation](https://api.veremark.com/external/v1/docs/)
+- [Getting started](https://help.veremark.com/getting-started-with-the-veremark-api)
+- [API reference](https://api.veremark.com/external/v1/docs/)
+- [Pricing](https://www.veremark.com/pricing)
+- [Support](https://help.veremark.com/)
+- [Blog](https://www.veremark.com/resources/blog)
+- [Terms of service](https://www.veremark.com/legal/terms-of-service)
+- [Privacy policy](https://www.veremark.com/legal/privacy-policy)
+- [Status](https://status.veremark.com/)
+
+## API Evangelist rating
+
+**Kin Score 57.4** — strong · rubric 0.30.0 · scored 2026-12-24
+
+| Facet | Score |
+|---|---|
+| Discoverability | 66.1 |
+| Contract quality | 58.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 21.4 |
+| Developer ergonomics | 70.7 |
+| Access clarity | 48.5 |
+
+**Agent readiness 29.2** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | derived (partial credit) |
+| OpenAPI Examples | — |
+| Rate Limit Signal | documented (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/veremark/](https://apis.io/providers/veremark/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Veremark: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/veremark/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
